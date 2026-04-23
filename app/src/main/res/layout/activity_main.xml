@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#2C2A24">   <!-- dark parchment background -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Title with serif font & gold accent -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TIC TAC TOE"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#D4AF37"
+            android:fontFamily="serif"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Turn / Winner message -->
+        <TextView
+            android:id="@+id/tv_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Player X's turn"
+            android:textSize="20sp"
+            android:textColor="#E6D5B8"
+            android:fontFamily="serif"
+            android:layout_marginBottom="24dp"
+            android:background="#3E3A33"
+            android:padding="12dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:letterSpacing="0.05" />
+
+        <!-- GridLayout 3x3 for the board -->
+        <GridLayout
+            android:id="@+id/board_grid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:rowCount="3"
+            android:layout_marginBottom="32dp"
+            android:background="#3E3A33"
+            android:padding="8dp">
+
+            <!-- We'll dynamically create 9 buttons in code, but we can also define them here.
+                 I'll define them manually for clarity. Each gets an ID. -->
+            <!-- Row 0 -->
+            <Button android:id="@+id/btn_00" style="@style/CellButton" />
+            <Button android:id="@+id/btn_01" style="@style/CellButton" />
+            <Button android:id="@+id/btn_02" style="@style/CellButton" />
+            <!-- Row 1 -->
+            <Button android:id="@+id/btn_10" style="@style/CellButton" />
+            <Button android:id="@+id/btn_11" style="@style/CellButton" />
+            <Button android:id="@+id/btn_12" style="@style/CellButton" />
+            <!-- Row 2 -->
+            <Button android:id="@+id/btn_20" style="@style/CellButton" />
+            <Button android:id="@+id/btn_21" style="@style/CellButton" />
+            <Button android:id="@+id/btn_22" style="@style/CellButton" />
+
+        </GridLayout>
+
+        <!-- Reset Button -->
+        <Button
+            android:id="@+id/btn_reset"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="♜ NEW GAME"
+            android:textSize="18sp"
+            android:fontFamily="serif"
+            android:backgroundTint="#8B7D6B"
+            android:textColor="#F5E7D9"
+            android:paddingStart="32dp"
+            android:paddingEnd="32dp"
+            android:letterSpacing="0.1" />
+
+    </LinearLayout>
+</ScrollView>
